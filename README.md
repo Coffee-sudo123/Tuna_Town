@@ -1,18 +1,28 @@
-## Getting Started
+# Tuna Town
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Tuna Town is a Java 17 / FXGL incremental fishing game. Fish from the dock, sell your haul for Tuna Coins and Scrap, improve your gear, and prestige for permanent Golden Tuna Tokens.
 
-## Folder Structure
+## Run it
 
-The workspace contains two folders by default, where:
+From the project root on Windows, use the Maven Wrapper:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+```powershell
+.\mvnw.cmd compile exec:java
+```
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+The project requires a JDK 17 installation. Maven downloads the declared FXGL dependency the first time it runs.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Controls
 
-## Dependency Management
+- Hold the left mouse button over the ocean for a 2.5x Turbo Winch.
+- Release the button while the green `RELEASE!` ring is visible to Power Yank: faster reeling, a stronger catch, and more Frenzy charge.
+- Use the Rod & Boat, Tuna Market, and Town & Prestige tabs on the right to buy upgrades.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+The game automatically drops, catches, reels, and sells fish. Tuna Frenzy gives 3x payouts for 15 seconds after its gauge fills; Crab Pots earn passive coins every three seconds; prestige resets a run for Golden Tuna Tokens.
+
+## Verify the build
+
+```powershell
+.\mvnw.cmd test
+.\mvnw.cmd package
+```

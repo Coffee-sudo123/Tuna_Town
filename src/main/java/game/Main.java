@@ -1,22 +1,14 @@
 package game;
 
-import com.almasb.fxgl.app.GameApplication;
-import com.almasb.fxgl.app.GameSettings;
-
 /**
- * Application entry point for Tuna Town.
+ * Maven launch entry point for Tuna Town.
  */
-public class Main extends GameApplication {
+public final class Main {
 
-    @Override
-    protected void initSettings(GameSettings settings) {
-        settings.setWidth(800);
-        settings.setHeight(600);
-        settings.setTitle("Tuna Town");
-        settings.setVersion("0.1");
+    private Main() {
     }
 
     public static void main(String[] args) {
-        launch(args);
+        TunaTownApp.main(args);
     }
 }
